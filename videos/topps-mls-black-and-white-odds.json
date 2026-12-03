@@ -1,0 +1,167 @@
+{
+  "slug": "topps-mls-black-and-white-odds",
+  "videoId": "ZcQyvhPnGqA",
+  "title": "1 in 2,286 Packs for Any GI Auto Full Color | 2026 Topps MLS Black & White",
+  "date": "2026-11-30",
+  "sortIndex": 7,
+  "topic": "2026 Topps MLS Black and White Soccer: official per-pack odds (remake: hook shows Messi GI Auto Full Color 1/1)",
+  "categories": [
+    "sports"
+  ],
+  "format": "odds-breakdowns",
+  "featured": false,
+  "figures": "locked",
+  "image": "/images/ZcQyvhPnGqA.jpg",
+  "imageAlt": "YouTube thumbnail with the hook text 1 IN 2,286 and the banner MLS BLACK & WHITE.",
+  "summary": "Official per-pack odds for 2026 Topps MLS Black and White. Each ratio covers any card in that tier, not one player. An earlier upload of this topic was replaced.",
+  "paragraphs": [
+    "This page is the remake. An earlier upload was replaced. The hook is the Global Impact Autograph Full Color tier: 1:2,286 packs for any card in that tier. The Messi 1/1 image is an example. It is not that card's odds.",
+    "The ratios come from the Topps odds PDF on Topps' Shopify CDN. When the lock was written, 2026 Topps MLS Black and White was not in the list on topps.com/pages/odds, so the sheet was not opened from that page. The column header on the sheet is Odds (Per Pack). All ratios below are per pack."
+  ],
+  "takeaways": [
+    "Any Global Impact Autograph Full Color card is 1:2,286 packs. A specific card in that tier is rarer.",
+    "Any Developmental Autograph Full Color card is 1:5,333 packs, the highest ratio on the sheet. No image of that parallel had been released, so the video does not put another tier's card next to that rate.",
+    "The hobby box is listed at $149.99, with 8 packs of 6 cards, 1 autograph, and 4 numbered parallels."
+  ],
+  "tables": [
+    {
+      "kind": "config",
+      "heading": "Hobby box",
+      "intro": "Price and configuration from Breaking Analytics, Checklist Insider, the Topps product page, and the sealed-box photo.",
+      "caption": "2026 Topps MLS Black and White hobby configuration.",
+      "columns": [
+        "Item",
+        "Figure"
+      ],
+      "rows": [
+        [
+          "List price",
+          "$149.99 hobby box"
+        ],
+        [
+          "Packs",
+          "8 packs per box, 6 cards per pack"
+        ],
+        [
+          "Autograph",
+          "1 autograph card per box"
+        ],
+        [
+          "Numbered parallels",
+          "4 numbered parallels per box, per Checklist Insider and Breaking Analytics"
+        ],
+        [
+          "EQL",
+          "Raffle opened November 30, 2026, at 12:00 PM ET, for one hour. Entries were drawn, not first come, first served. The Topps page said available on EQL until 1 PM EST."
+        ],
+        [
+          "Flashpoint print run",
+          "Limited to 20 copies per subject, from the Topps product page. That is a print run, not the 1:421 pack rate."
+        ]
+      ]
+    },
+    {
+      "kind": "odds",
+      "heading": "Per-pack odds",
+      "intro": "Official sheet, per pack. Each line covers any card in that tier. The sheet misspells the Full Color developmental row as DEVELOPMEMTAL. Cardsmiths per-box labels were not used.",
+      "caption": "2026 Topps MLS Black and White odds from the official per-pack sheet.",
+      "columns": [
+        "Tier",
+        "Odds",
+        "Covers"
+      ],
+      "rows": [
+        [
+          "Global Impact Autograph Full Color",
+          "1:2,286 per pack",
+          "ANY Global Impact Autograph Full Color parallel card. The Global Impact autograph set is 18 cards. Not one player."
+        ],
+        [
+          "Developmental Autograph Full Color",
+          "1:5,333 per pack",
+          "ANY Developmental Autograph Full Color parallel card. Not one player. This is the highest ratio on the sheet."
+        ],
+        [
+          "Developmental Autograph Red",
+          "1:457 per pack",
+          "ANY Developmental Autograph Red parallel card. Not one player."
+        ],
+        [
+          "Flashpoint",
+          "1:421 per pack",
+          "ANY Flashpoint card. The checklist counts 5 cards: Messi, Son, Beckham, Mehmeti, and Griezmann."
+        ],
+        [
+          "Golden Hour",
+          "1:57 per pack",
+          "ANY Golden Hour card. The checklist counts 15 cards."
+        ]
+      ]
+    }
+  ],
+  "chaseCards": [
+    {
+      "name": "Lionel Messi, Global Impact Autograph Full Color",
+      "detail": "The preview image shows 1/1. That stamp describes the card in the photo. The odds stated with it are 1:2,286 for any Full Color Global Impact autograph, not for Messi alone."
+    },
+    {
+      "name": "David Beckham, Flashpoint",
+      "detail": "An example of the 5-card Flashpoint set. The 1:421 rate is any Flashpoint card. Flashpoint is limited to 20 copies per subject."
+    },
+    {
+      "name": "Zlatan Ibrahimovic, Golden Hour",
+      "detail": "The preview is stamped 01/50. The 1:57 rate is any Golden Hour card, not this card."
+    },
+    {
+      "name": "Armando Mehmeti, Developmental Autograph Red",
+      "detail": "The image is the Red parallel, stamped 01/10, and it is paired only with the Red rate of 1:457 for any Red card in that tier. It is not a Full Color card."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Topps official odds PDF",
+      "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_MLS_B_W_Odds_1.pdf",
+      "note": "Per pack. sha256 2eefdeefd325329c56d7da09a95b6a9cc47e26ece55c5fe34eb358f815464070. 121,671 bytes."
+    },
+    {
+      "name": "Topps checklist PDF",
+      "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_MLS_Black_and_White_-_Checklist_1.pdf",
+      "note": "Set sizes. Checklist caveat: actual contents and odds may vary."
+    },
+    {
+      "name": "Topps product page",
+      "url": "https://www.topps.com/pages/topps-mls-black-and-white-soccer",
+      "note": "EQL window and Flashpoint limited to 20 copies per subject."
+    },
+    {
+      "name": "Topps odds directory",
+      "url": "https://www.topps.com/pages/odds",
+      "note": "Checked November 30, 2026. This product was not in the fetched list."
+    },
+    {
+      "name": "Checklist Insider",
+      "url": "https://www.checklistinsider.com/2026-topps-black-white-mls-soccer",
+      "note": "Same ratios, price, configuration, and preview images."
+    },
+    {
+      "name": "Crowz Card Guide",
+      "url": "https://crowzcardguide.com/boxes/2026-topps-mls-black-and-white-soccer/",
+      "note": "32-row reproduction headed Odds (Per Pack)."
+    },
+    {
+      "name": "Breaking Analytics",
+      "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-mls-black-and-white-soccer/",
+      "note": "EQL time, $149.99, and box configuration."
+    }
+  ],
+  "credits": [
+    "Box and card images are Topps preview images via Checklist Insider."
+  ],
+  "notes": [
+    "Cards shown are examples. The odds are not the odds of those specific cards.",
+    "Topps had not released a Developmental Autograph Full Color image when the remake was made. The 1:5,333 rate is not shown beside a card from another tier.",
+    "Voiceover for the video is AI-generated text-to-speech."
+  ],
+  "correction": null,
+  "duration": null
+}

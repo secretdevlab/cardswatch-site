@@ -1,0 +1,171 @@
+{
+  "slug": "topps-black-and-white-baseball-odds",
+  "videoId": "qB2AI7KjwaQ",
+  "title": "1 in 7,000 Packs for Any On-Card Auto Full Color | 2026 Topps Black & White Baseball",
+  "date": "2026-12-02",
+  "sortIndex": 11,
+  "topic": "2026 Topps Black and White Baseball official hobby odds. On-Card Autographs Full Color is 1:7,000 for any card in that row.",
+  "categories": [
+    "sports"
+  ],
+  "format": "odds-breakdowns",
+  "featured": true,
+  "figures": "locked",
+  "image": "/images/qB2AI7KjwaQ.jpg",
+  "imageAlt": "YouTube thumbnail with the hook text 1 IN 7,000 PACKS and the banner B&W BASEBALL.",
+  "summary": "Official hobby per-pack odds for 2026 Topps Black and White Baseball. 1:7,000 covers any On-Card Autographs Full Color card, not one player.",
+  "paragraphs": [
+    "The odds are the Hobby column of the official Topps PDF linked from the Topps/EQL launch page. The set is also listed on the Topps odds directory. Mega odds are not the subject of the video, except where the sheet shows a dash.",
+    "The launch listing says 10 packs per box and 8 cards per pack. Official box art from the same gallery is printed 8 PACKS PER BOX. The video does not pick a side, and this page does not either. Per-pack odds do not depend on that count. The one-autograph promise is on both the listing and the box."
+  ],
+  "takeaways": [
+    "Any On-Card Autographs Full Color card is 1:7,000 hobby packs. The Jacob Misiorowski 1/1 preview is an example of that row, not the rate for Misiorowski alone.",
+    "Hobby boxes are listed at $349.99 and the product page says available December 16. Topps lists one autograph per hobby box.",
+    "Packs per box are not treated as settled, because the listing and the box art disagree."
+  ],
+  "tables": [
+    {
+      "kind": "config",
+      "heading": "Hobby release",
+      "intro": "Price, date, and the autograph promise are the settled lines. The pack count is printed both ways in official sources, so it is not stated as a single number.",
+      "caption": "2026 Topps Black and White Baseball hobby release details.",
+      "columns": [
+        "Item",
+        "Figure"
+      ],
+      "rows": [
+        [
+          "Available",
+          "December 16, from the Topps product page"
+        ],
+        [
+          "List price",
+          "US$349.99 on the official EQL launch page"
+        ],
+        [
+          "Autograph",
+          "1 autograph per hobby box, on the listing and printed on the box"
+        ],
+        [
+          "Packs per box",
+          "Not settled. The EQL listing says 10 packs per box and 8 cards per pack. The official box art is printed 8 PACKS PER BOX."
+        ],
+        [
+          "Other listing lines not used as settled facts",
+          "The listing also says five parallels numbered to 99 or lower, and 14 inserts or short prints. The spoken script does not state those, because of the pack-count conflict."
+        ]
+      ]
+    },
+    {
+      "kind": "odds",
+      "heading": "Hobby odds the video states",
+      "intro": "Official Hobby column, per pack. Each ratio covers the whole sheet row, not one player. The sheet has more rows. This table is the rows the video and its description state. Prized Portraits and base Developmental were marked as droppable and are not in the spoken script, so their ratios are not added here.",
+      "caption": "2026 Topps Black and White Baseball hobby odds from the official sheet, for the rows the video states.",
+      "columns": [
+        "Sheet row",
+        "Hobby odds",
+        "Covers"
+      ],
+      "rows": [
+        [
+          "On-Card Autographs Full Color",
+          "1:7,000 per hobby pack",
+          "ANY card in the On-Card Autographs Full Color row. Hobby only. The Mega column on this row is a dash."
+        ],
+        [
+          "On-Card Autographs",
+          "1:1,400 per hobby pack",
+          "ANY card in the non-Full-Color on-card autograph row. Hobby only. The lock says this line may appear in the description rather than as the hook."
+        ],
+        [
+          "Flashpoint",
+          "1:722 per hobby pack",
+          "ANY Flashpoint card. Hobby only. The official checklist has 5 subjects: Shohei Ohtani, Bryce Harper, Pete Crow-Armstrong, Mike Trout, and Cam Schlittler."
+        ],
+        [
+          "Golden Hour",
+          "1:96 per hobby pack",
+          "ANY Golden Hour card. Hobby only. The official checklist has 15 subjects, GH-1 through GH-15."
+        ],
+        [
+          "Autographs Orange",
+          "1:230 per hobby pack",
+          "ANY Orange autograph, the sticker-autograph Orange parallel, across sticker subjects. The Mega column on this row is 1:488 and is not the figure the video states."
+        ],
+        [
+          "Depth of Field Orange",
+          "1:877 per hobby pack",
+          "ANY Depth of Field Orange card. The Mega column on this row is 1:1,221 and is not the figure the video states."
+        ]
+      ]
+    }
+  ],
+  "chaseCards": [
+    {
+      "name": "Jacob Misiorowski, on-card autograph preview",
+      "detail": "Official preview, gold-ink signature, stamped 1/1, with an RC logo. HobbyMonitor maps that preview to the Full Color on-card line. The 1:7,000 rate is any card in that row. The 1/1 stamp is on the preview. It is not a print run printed on the odds sheet."
+    },
+    {
+      "name": "Pete Crow-Armstrong, Flashpoint",
+      "detail": "Checklist FP-3. The 1:722 rate is any Flashpoint card."
+    },
+    {
+      "name": "Cam Schlittler, Golden Hour",
+      "detail": "Checklist GH-7. The preview is stamped 01/50. The sheet does not print a /50 run. The stated odds are 1:96 for any Golden Hour card."
+    },
+    {
+      "name": "Munetaka Murakami, Autographs Orange",
+      "detail": "Sticker autograph preview stamped 1/5. The 1:230 rate is any Orange autograph."
+    },
+    {
+      "name": "Ichiro, Depth of Field Orange",
+      "detail": "Checklist DF-20. The preview is stamped 1/5. The 1:877 rate is any Depth of Field Orange card."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Official odds PDF",
+      "url": "https://cdn.sanity.io/files/hj34sz77/production/77d4667b72fffcefe7aa968587cfe62ed7953806.pdf",
+      "note": "Linked from the Topps/EQL launch page. Title line: 2026 Black & White Baseball."
+    },
+    {
+      "name": "Official checklist PDF",
+      "url": "https://cdn.sanity.io/files/hj34sz77/production/f35d21297ba8454445847908c26da42fad94253f.pdf",
+      "note": "Subject lists used to name the Flashpoint and Golden Hour sets."
+    },
+    {
+      "name": "Official launch listing",
+      "url": "https://launches.topps.com/en-US/launch/2026-topps-black-and-white-baseball-hobby-box-pre-order",
+      "note": "US$349.99, one autograph per box, and the 10-pack listing that conflicts with the box art."
+    },
+    {
+      "name": "Topps product page",
+      "url": "https://www.topps.com/pages/topps-black-and-white-baseball",
+      "note": "Available December 16."
+    },
+    {
+      "name": "Topps odds directory",
+      "url": "https://www.topps.com/pages/odds",
+      "note": "The set is listed."
+    },
+    {
+      "name": "Checklist Insider",
+      "url": "https://www.checklistinsider.com/2026-topps-black-white-baseball",
+      "note": "Used to identify preview subjects, not as the odds source."
+    },
+    {
+      "name": "HobbyMonitor",
+      "url": "https://www.hobbymonitor.com/insights/2026-topps-black-and-white-baseball-the-complete-odds-parallel-and-print-run-breakdown",
+      "note": "Used only to map the Misiorowski preview to the Full Color on-card line. Its print-run estimates are not used."
+    }
+  ],
+  "credits": [
+    "Official Topps preview and box images from the EQL launch gallery (cdn.eql.media). Previews may differ from final cards."
+  ],
+  "notes": [
+    "Official sheet disclaimer: checklists and odds reflect the intended configuration at the time of production, but actual contents and odds may vary, and inclusion of a subject does not guarantee that it will appear in every parallel or variation.",
+    "Voiceover for the video is AI-generated text-to-speech."
+  ],
+  "correction": null,
+  "duration": null
+}

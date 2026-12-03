@@ -1,0 +1,14 @@
+{
+  "name": "cardswatch-site",
+  "private": true,
+  "type": "module",
+  "description": "Static site for the Cards Watch YouTube channel.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "SITE_URL=http://127.0.0.1:4173 node scripts/build.mjs && python3 -m http.server 4173 -d _site"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
