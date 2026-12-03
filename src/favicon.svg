@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Cards Watch">
+  <rect width="32" height="32" rx="7" fill="#070b16"/>
+  <path d="M16 5.2 25.2 15 16 24.8 6.8 15Z" fill="#ffe14a"/>
+  <rect x="5" y="23.2" width="22" height="4.2" rx="1.2" fill="#e10600"/>
+</svg>

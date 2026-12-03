@@ -1,0 +1,50 @@
+{
+  "slug": "example-video",
+  "videoId": "xxxxxxxxxxx",
+  "title": "Video title, copied from YouTube",
+  "date": "2026-12-03",
+  "sortIndex": 15,
+  "topic": "One line on what the video covers",
+  "summary": "One or two sentences for the meta description. Include the covers wording if the page states odds.",
+  "categories": ["sports"],
+  "format": "odds-breakdowns",
+  "featured": false,
+  "figures": "locked",
+  "duration": null,
+  "image": "/images/xxxxxxxxxxx.jpg",
+  "imageAlt": "What the thumbnail shows.",
+  "paragraphs": [
+    "Short intro copied from the lock file. Do not add a number that is not in the lock."
+  ],
+  "takeaways": [
+    "One locked fact, with the covers wording if it is an odds ratio."
+  ],
+  "tables": [
+    {
+      "kind": "odds",
+      "heading": "Per-pack odds",
+      "intro": "Name the sheet and say each ratio covers the whole tier, not one card.",
+      "caption": "Source and date of the odds.",
+      "columns": ["Tier", "Odds", "Covers"],
+      "rows": [
+        ["Example tier", "1:100 per pack", "ANY card in that tier, not one player."]
+      ]
+    }
+  ],
+  "chaseCards": [
+    {
+      "name": "Example card",
+      "detail": "Say that the tier rate is not this card's odds."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Source name",
+      "url": "https://example.com/source",
+      "note": "What this source supports."
+    }
+  ],
+  "credits": ["Who made the photo, if known."],
+  "notes": ["Any sheet caveat from the lock file."],
+  "correction": null
+}

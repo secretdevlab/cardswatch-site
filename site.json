@@ -1,0 +1,57 @@
+{
+  "name": "Cards Watch",
+  "url": "https://secretdevlab.github.io/cardswatch-site",
+  "channelUrl": "https://www.youtube.com/channel/UCfvu8QeU1HArCVa-qW_Tn9w",
+  "channelId": "UCfvu8QeU1HArCVa-qW_Tn9w",
+  "locale": "en",
+  "description": "Trading-card news, pack and box odds, chase cards, market stories, and card history from the Cards Watch YouTube channel. Sports comes first, plus Pokémon and non-sports.",
+  "defaultImage": "/images/og-default.png",
+  "defaultImageAlt": "Cards Watch mark: a gold diamond and a red bar on a dark navy card.",
+  "imageWidth": 1280,
+  "imageHeight": 720,
+  "excludedVideoIds": ["1qTcLkFrspk", "ZaDvGyTnB98"],
+  "categories": [
+    {
+      "slug": "sports",
+      "name": "Sports",
+      "description": "Football, basketball, baseball, soccer, hockey, and other sports-card releases. This is the channel's main focus."
+    },
+    {
+      "slug": "pokemon",
+      "name": "Pokémon",
+      "description": "Pokémon TCG products, resale notes, and historic Pokémon cards covered on the channel."
+    },
+    {
+      "slug": "non-sports",
+      "name": "Non-Sports",
+      "description": "Non-sports sets, including wrestling and entertainment cards."
+    }
+  ],
+  "formats": [
+    {
+      "slug": "odds-breakdowns",
+      "name": "Odds Breakdowns",
+      "description": "Pack and box odds copied from a verified lock. Each ratio covers any card in that insert or tier, not one specific card or player."
+    },
+    {
+      "slug": "chase-showcases",
+      "name": "Chase Showcases",
+      "description": "Named chase cards, print runs, and box configuration. These pages state pull odds only when a lock file includes them."
+    },
+    {
+      "slug": "market-stories",
+      "name": "Market Stories",
+      "description": "Reported sales and store prices, with the grade, date, and source on each figure. Not financial advice."
+    },
+    {
+      "slug": "card-history",
+      "name": "Card History",
+      "description": "Historic sets and record sales. Older sets in these videos did not publish pack odds, so these pages do not invent any."
+    },
+    {
+      "slug": "news",
+      "name": "News",
+      "description": "Release news. If the manufacturer has not posted odds, the page says so and does not estimate them."
+    }
+  ]
+}
