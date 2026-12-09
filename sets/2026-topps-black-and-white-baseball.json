@@ -1,0 +1,103 @@
+{
+  "slug": "2026-topps-black-and-white-baseball",
+  "name": "2026 Topps Black and White Baseball",
+  "manufacturer": "Topps",
+  "sport": "Baseball",
+  "releaseDate": "2026-12-16",
+  "releaseLabel": "Available December 16, 2026, from the Topps product page.",
+  "summary": "Official hobby-column odds for the rows the video states. Each ratio covers any card in that sheet row. Packs per box are not settled.",
+  "videoSlugs": [
+    "topps-black-and-white-baseball-odds"
+  ],
+  "amazonQuery": "2026 Topps Black and White Baseball hobby box",
+  "oddsStatus": "posted",
+  "oddsNote": "Official Hobby column, per pack. Each ratio covers the whole sheet row, not one player. The sheet has more rows than the video states; those extra rows are not copied here.",
+  "oddsSourceName": "Official 2026 Black & White Baseball odds PDF",
+  "oddsSourceUrl": "https://cdn.sanity.io/files/hj34sz77/production/77d4667b72fffcefe7aa968587cfe62ed7953806.pdf",
+  "checklistStatus": "partial",
+  "checklistNote": "Subject counts below are from the official checklist PDF as used in the lock. The full name list is not copied, except the five Flashpoint names.",
+  "overview": [
+    "Hobby boxes are listed at $349.99 on the official EQL launch page. Topps lists one autograph per hobby box.",
+    "The EQL listing says 10 packs per box and 8 cards per pack. Official box art from the same gallery is printed 8 packs per box. This page does not pick one pack count."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "Not settled. The listing says 10 packs. The box art says 8 packs.",
+      "cardsPerPack": "8, on the EQL listing",
+      "hits": "1 autograph per box",
+      "msrp": "$349.99",
+      "msrpOfficial": true
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Inserts",
+      "name": "Flashpoint",
+      "detail": "5 subjects: Shohei Ohtani, Bryce Harper, Pete Crow-Armstrong, Mike Trout, and Cam Schlittler. Hobby only."
+    },
+    {
+      "group": "Inserts",
+      "name": "Golden Hour",
+      "detail": "15 subjects, GH-1 through GH-15. Hobby only."
+    },
+    {
+      "group": "Autographs",
+      "name": "On-Card Autographs Full Color",
+      "detail": "A sheet row. The Jacob Misiorowski 1/1 preview is an example, not the rate for one player."
+    },
+    {
+      "group": "Autographs",
+      "name": "On-Card Autographs",
+      "detail": "The non-Full-Color on-card row. Hobby only."
+    },
+    {
+      "group": "Autographs",
+      "name": "Autographs Orange",
+      "detail": "Sticker-autograph Orange parallel."
+    },
+    {
+      "group": "Parallels",
+      "name": "Depth of Field Orange",
+      "detail": "A parallel row. The Ichiro 1/5 stamp is on a preview, not a print run from the odds sheet."
+    }
+  ],
+  "odds": [
+    {
+      "row": "On-Card Autographs Full Color",
+      "box": "Hobby",
+      "odds": "1:7,000 per pack",
+      "covers": "ANY card in the On-Card Autographs Full Color row. Not one player."
+    },
+    {
+      "row": "On-Card Autographs",
+      "box": "Hobby",
+      "odds": "1:1,400 per pack",
+      "covers": "ANY card in the non-Full-Color on-card autograph row. Not one player."
+    },
+    {
+      "row": "Flashpoint",
+      "box": "Hobby",
+      "odds": "1:722 per pack",
+      "covers": "ANY Flashpoint card."
+    },
+    {
+      "row": "Golden Hour",
+      "box": "Hobby",
+      "odds": "1:96 per pack",
+      "covers": "ANY Golden Hour card."
+    },
+    {
+      "row": "Autographs Orange",
+      "box": "Hobby",
+      "odds": "1:230 per pack",
+      "covers": "ANY Orange autograph in the sticker-autograph Orange parallel."
+    },
+    {
+      "row": "Depth of Field Orange",
+      "box": "Hobby",
+      "odds": "1:877 per pack",
+      "covers": "ANY Depth of Field Orange card."
+    }
+  ]
+}

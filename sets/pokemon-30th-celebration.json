@@ -1,0 +1,58 @@
+{
+  "slug": "pokemon-30th-celebration",
+  "name": "Pokémon TCG 30th Celebration",
+  "manufacturer": "Pokémon",
+  "sport": "Pokémon",
+  "releaseDate": "2026-09-16",
+  "releaseLabel": "Elite Trainer Box launch September 16, 2026. Day and Night Ultra-Premium Collections launch November 6, 2026, on the Pokémon product pages.",
+  "summary": "Official contents for the Elite Trainer Box. Pokémon has not posted pack insertion odds. Store and resale figures are CardWire's December 2, 2026 report, not a manufacturer MSRP.",
+  "videoSlugs": [
+    "pokemon-30th-etb-trap"
+  ],
+  "amazonQuery": "Pokemon 30th Celebration Elite Trainer Box",
+  "oddsStatus": "not-posted",
+  "oddsNote": "The official product pages list contents and do not list pack insertion odds.",
+  "checklistStatus": "partial",
+  "checklistNote": "No card checklist is in the site data. The lines below are product contents from the official gallery pages.",
+  "overview": [
+    "The Elite Trainer Box page lists 9 booster packs and accessories. That is box contents, not a pull rate.",
+    "CardWire's December 2, 2026 update reports an eBay median of about $108 for the Elite Trainer Box, from 230 sales between November 18 and December 2, and lists store prices. Those are reported prices, not an official MSRP, and this page does not rank them."
+  ],
+  "boxes": [
+    {
+      "name": "Elite Trainer Box",
+      "packs": "9 booster packs",
+      "cardsPerPack": "TBD",
+      "hits": "TBD",
+      "msrp": null,
+      "msrpOfficial": false,
+      "note": "Launch September 16, 2026. Cards per pack are not in the site data."
+    },
+    {
+      "name": "Ultra-Premium Collection, Day",
+      "packs": "TBD",
+      "cardsPerPack": "TBD",
+      "hits": "TBD",
+      "msrp": null,
+      "msrpOfficial": false,
+      "note": "Launch November 6, 2026. CardWire lists $250 at Target online."
+    },
+    {
+      "name": "Ultra-Premium Collection, Night",
+      "packs": "TBD",
+      "cardsPerPack": "TBD",
+      "hits": "TBD",
+      "msrp": null,
+      "msrpOfficial": false,
+      "note": "Launch November 6, 2026. CardWire lists $250 at Target online."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Base",
+      "name": "Elite Trainer Box contents",
+      "detail": "9 booster packs and listed accessories on the official gallery page. Individual card names are not in the site data."
+    }
+  ],
+  "odds": []
+}

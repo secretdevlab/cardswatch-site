@@ -147,3 +147,57 @@ export function videosInCategory(videos, slug) {
 export function videosInFormat(videos, slug) {
   return videos.filter((video) => video.format === slug);
 }
+
+export function loadSets(root) {
+  const dir = join(root, "sets");
+  const files = readdirSync(dir).filter((name) => name.endsWith(".json") && !name.startsWith("_"));
+  const sets = [];
+  for (const file of files) {
+    const set = JSON.parse(readFileSync(join(dir, file), "utf8"));
+    const label = `sets/${file}`;
+    if (file !== `${set.slug}.json`) fail(label, "file name must match slug");
+    if (!SLUG.test(set.slug)) fail(label, "slug must be lowercase hyphenated words");
+    if (!set.name?.trim() || !set.manufacturer?.trim() || !set.sport?.trim() || !set.summary?.trim()) {
+      fail(label, "name, manufacturer, sport, and summary are required");
+    }
+    if (set.releaseDate != null && !DATE.test(set.releaseDate)) fail(label, "releaseDate must be YYYY-MM-DD or null");
+    if (set.oddsStatus !== "posted" && set.oddsStatus !== "not-posted") fail(label, "oddsStatus must be posted or not-posted");
+    if (!Array.isArray(set.boxes) || !Array.isArray(set.checklist) || !Array.isArray(set.overview)) {
+      fail(label, "boxes, checklist, and overview must be arrays");
+    }
+    if (!set.amazonQuery?.trim()) fail(label, "amazonQuery is required");
+    if (set.oddsStatus === "posted") {
+      if (!Array.isArray(set.odds) || set.odds.length === 0) fail(label, "posted odds need at least one row");
+      for (const row of set.odds) {
+        if (!row.row?.trim() || !row.box?.trim() || !row.odds?.trim() || !row.covers?.trim()) {
+          fail(label, "each odds row needs row, box, odds, and covers");
+        }
+      }
+    } else if (set.odds?.length) {
+      fail(label, "not-posted sets cannot include odds rows");
+    }
+    for (const item of set.checklist) {
+      if (!item.group?.trim() || !item.name?.trim() || !item.detail?.trim()) {
+        fail(label, "checklist items need group, name, and detail");
+      }
+    }
+    sets.push(set);
+  }
+  sets.sort((a, b) => String(b.releaseDate || "").localeCompare(String(a.releaseDate || "")));
+  return sets;
+}
+
+export function monthKey(iso) {
+  if (!iso) return "undated";
+  return iso.slice(0, 7);
+}
+
+export function monthLabel(key) {
+  if (key === "undated") return "Date not in the site data";
+  const [year, month] = key.split("-").map(Number);
+  return new Date(Date.UTC(year, month - 1, 1)).toLocaleDateString("en-US", {
+    timeZone: "UTC",
+    month: "long",
+    year: "numeric",
+  });
+}

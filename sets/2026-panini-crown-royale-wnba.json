@@ -1,0 +1,60 @@
+{
+  "slug": "2026-panini-crown-royale-wnba",
+  "name": "2026 Panini Crown Royale WNBA",
+  "manufacturer": "Panini",
+  "sport": "Basketball",
+  "releaseDate": null,
+  "releaseLabel": "Listed under Upcoming Releases when the video was made. A street date is not in the site data.",
+  "summary": "The first WNBA Crown Royale hobby box: official configuration and on-average contents. Panini has not posted pack odds.",
+  "videoSlugs": [
+    "crown-royale-wnba-chase"
+  ],
+  "amazonQuery": "2026 Panini Crown Royale WNBA hobby box",
+  "oddsStatus": "not-posted",
+  "oddsNote": "Panini has not posted pack insertion odds. The on-average box contents are not pull rates for one player.",
+  "checklistStatus": "partial",
+  "checklistNote": "The player checklist was not posted. The names below are official preview cards, not a checklist.",
+  "overview": [
+    "Panini calls this the first WNBA Crown Royale. The hobby box is listed at $199.95.",
+    "On average, the box contains 2 autographs, 1 memorabilia card, 1 insert or insert parallel, 2 base parallels, and 2 base cards. The box front's line of 3 autographs or memorabilia cards matches two autographs plus one memorabilia."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "1",
+      "cardsPerPack": "8",
+      "hits": "2 autographs and 1 memorabilia per box, on average, plus 1 insert or insert parallel, 2 base parallels, and 2 base cards",
+      "msrp": "$199.95",
+      "msrpOfficial": true,
+      "note": "16 boxes per case. Panini homepage under Upcoming Releases."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Inserts",
+      "name": "Blank Slate",
+      "detail": "Short-print insert named by Panini. Caitlin Clark is the official preview. No pack odds."
+    },
+    {
+      "group": "Inserts",
+      "name": "Crown Jewels",
+      "detail": "Short-print insert named by Panini. Paige Bueckers is the official preview. No pack odds."
+    },
+    {
+      "group": "Inserts",
+      "name": "Reign Makers",
+      "detail": "Die-cut insert. Breanna Stewart Blue is the official preview. No pack odds."
+    },
+    {
+      "group": "Autographs",
+      "name": "Royal Signatures",
+      "detail": "On-card autographs. Napheesa Collier Purple is the official preview. No pack odds."
+    },
+    {
+      "group": "Autographs",
+      "name": "Majestic Signatures",
+      "detail": "On-card autographs. Sylvia Fowles Holo Gold is the official preview. No pack odds."
+    }
+  ],
+  "odds": []
+}

@@ -1,8 +1,16 @@
 {
   "name": "Cards Watch",
   "url": "https://secretdevlab.github.io/cardswatch-site",
-  "channelUrl": "https://www.youtube.com/channel/UCfvu8QeU1HArCVa-qW_Tn9w",
+  "channelUrl": "https://www.youtube.com/@cardswatch",
   "channelId": "UCfvu8QeU1HArCVa-qW_Tn9w",
+  "analyticsId": "G-SY99MGNQX9",
+  "amazonTag": "247deals0390-20",
+  "supplies": [
+    { "label": "Card sleeves", "query": "trading card sleeves" },
+    { "label": "Toploaders", "query": "card toploaders" },
+    { "label": "Binders", "query": "trading card binder" },
+    { "label": "Card storage", "query": "trading card storage box" }
+  ],
   "locale": "en",
   "description": "Trading-card news, pack and box odds, chase cards, market stories, and card history from the Cards Watch YouTube channel. Sports comes first, plus Pokémon and non-sports.",
   "defaultImage": "/images/og-default.png",

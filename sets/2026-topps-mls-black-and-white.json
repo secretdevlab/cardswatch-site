@@ -1,0 +1,88 @@
+{
+  "slug": "2026-topps-mls-black-and-white",
+  "name": "2026 Topps MLS Black and White",
+  "manufacturer": "Topps",
+  "sport": "Soccer",
+  "releaseDate": "2026-11-30",
+  "releaseLabel": "Hobby box EQL raffle opened November 30, 2026, at 12:00 PM ET. A ship date is not settled in the site data.",
+  "summary": "Official per-pack odds for the hobby sheet. Each ratio covers any card in that tier. The product was not on the Topps odds directory when the lock was written; the sheet is the Topps CDN PDF.",
+  "videoSlugs": [
+    "topps-mls-black-and-white-odds"
+  ],
+  "amazonQuery": "2026 Topps MLS Black and White hobby box",
+  "oddsStatus": "posted",
+  "oddsNote": "Official sheet column headed Odds (Per Pack). Each line covers any card in that tier, not one player.",
+  "oddsSourceName": "Topps MLS Black and White odds PDF",
+  "oddsSourceUrl": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_MLS_B_W_Odds_1.pdf",
+  "checklistStatus": "partial",
+  "checklistNote": "Set sizes below are the ones counted in the lock. A full checklist is not copied here.",
+  "overview": [
+    "The hobby box is listed at $149.99, with 8 packs of 6 cards, 1 autograph, and 4 numbered parallels.",
+    "Flashpoint is limited to 20 copies per subject. That print run is separate from the 1:421 pack rate, which covers any Flashpoint card."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "8",
+      "cardsPerPack": "6",
+      "hits": "1 autograph and 4 numbered parallels per box",
+      "msrp": "$149.99 in Breaking Analytics and Checklist Insider",
+      "msrpOfficial": false,
+      "note": "The Topps product page in the lock states the EQL window and the Flashpoint print run, not this price."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Inserts",
+      "name": "Flashpoint",
+      "detail": "5 cards: Messi, Son, Beckham, Mehmeti, and Griezmann. Limited to 20 copies per subject."
+    },
+    {
+      "group": "Inserts",
+      "name": "Golden Hour",
+      "detail": "15 cards."
+    },
+    {
+      "group": "Autographs",
+      "name": "Global Impact Autographs",
+      "detail": "18-card autograph set. The Full Color parallel is a separate odds row."
+    },
+    {
+      "group": "Autographs",
+      "name": "Developmental Autographs",
+      "detail": "Red and Full Color are separate tiers. A Full Color image had not been released when the video was made."
+    }
+  ],
+  "odds": [
+    {
+      "row": "Global Impact Autograph Full Color",
+      "box": "Hobby",
+      "odds": "1:2,286 per pack",
+      "covers": "ANY Global Impact Autograph Full Color parallel card. Not one player."
+    },
+    {
+      "row": "Developmental Autograph Full Color",
+      "box": "Hobby",
+      "odds": "1:5,333 per pack",
+      "covers": "ANY Developmental Autograph Full Color parallel card. Not one player."
+    },
+    {
+      "row": "Developmental Autograph Red",
+      "box": "Hobby",
+      "odds": "1:457 per pack",
+      "covers": "ANY Developmental Autograph Red parallel card. Not one player."
+    },
+    {
+      "row": "Flashpoint",
+      "box": "Hobby",
+      "odds": "1:421 per pack",
+      "covers": "ANY Flashpoint card in the 5-card set."
+    },
+    {
+      "row": "Golden Hour",
+      "box": "Hobby",
+      "odds": "1:57 per pack",
+      "covers": "ANY Golden Hour card in the 15-card set."
+    }
+  ]
+}

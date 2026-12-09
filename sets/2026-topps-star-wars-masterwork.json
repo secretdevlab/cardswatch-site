@@ -1,0 +1,85 @@
+{
+  "slug": "2026-topps-star-wars-masterwork",
+  "name": "2026 Topps Star Wars Masterwork",
+  "manufacturer": "Topps",
+  "sport": "Non-sports",
+  "releaseDate": "2026-12-02",
+  "releaseLabel": "Hobby-box presale is an EQL entry on December 2, 2026, at 12:00 PM ET. A street date is not in the site data.",
+  "summary": "Confirmed inserts and signers from the Topps product page. The odds sheet was not posted when the video was made.",
+  "videoSlugs": [
+    "topps-star-wars-masterwork-news"
+  ],
+  "amazonQuery": "2026 Topps Star Wars Masterwork hobby box",
+  "oddsStatus": "not-posted",
+  "oddsNote": "2026 Topps Star Wars Masterwork was not on the Topps odds page. No pack or box odds are stated. Preview serials are what a preview image shows.",
+  "checklistStatus": "partial",
+  "checklistNote": "Topps had not issued the checklist. The lines below are names from the product page and preview images, not a complete checklist.",
+  "overview": [
+    "Checklist Insider and Breaking Analytics list the hobby box at $499.99. That price was not in the Topps page text that was fetched, so it is not filed here as an official MSRP.",
+    "No box configuration is used. Breaking Analytics listed one, and Iconic Relics called the two-autograph claim unverified."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "TBD",
+      "cardsPerPack": "TBD",
+      "hits": "TBD",
+      "msrp": null,
+      "msrpOfficial": false,
+      "note": "Configuration was TBA on Checklist Insider."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Inserts",
+      "name": "Cosmic Chronicles",
+      "detail": "Original art by Traci Easterday, from the Topps product page."
+    },
+    {
+      "group": "Inserts",
+      "name": "Sidekicks Special",
+      "detail": "Character pairings by Nick Oei."
+    },
+    {
+      "group": "Inserts",
+      "name": "Dark Lord",
+      "detail": "Darth Maul story, including Maul - Shadow Lord."
+    },
+    {
+      "group": "Autographs",
+      "name": "On-card debuts",
+      "detail": "Jeremy Allen White, Wanda Sykes, and Danny Trejo."
+    },
+    {
+      "group": "Autographs",
+      "name": "Returning signers",
+      "detail": "Mark Hamill, Hayden Christensen, and Harrison Ford, plus others named only as many others."
+    },
+    {
+      "group": "Autographs",
+      "name": "Galactic Credits",
+      "detail": "Bronze, Silver, and Gold-Plated. No odds."
+    },
+    {
+      "group": "Relics",
+      "name": "Razor Crest relics",
+      "detail": "From The Mandalorian and Grogu. No odds."
+    },
+    {
+      "group": "Parallels",
+      "name": "Kylo Ren Silver Frame preview",
+      "detail": "Adam Driver preview image shows 5/5. Preview serials may not match final cards. Not a pack odd."
+    },
+    {
+      "group": "Parallels",
+      "name": "Red",
+      "detail": "Darth Maul preview shows 07/25. Checklist Insider says Red is numbered to 25."
+    },
+    {
+      "group": "Parallels",
+      "name": "Orange",
+      "detail": "Boba Fett preview shows 10/10. Checklist Insider says Orange is numbered to 10."
+    }
+  ],
+  "odds": []
+}

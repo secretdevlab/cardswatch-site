@@ -1,0 +1,110 @@
+{
+  "slug": "2025-26-topps-stadium-club-basketball",
+  "name": "2025-26 Topps Stadium Club Basketball",
+  "manufacturer": "Topps",
+  "sport": "Basketball",
+  "releaseDate": "2026-11-25",
+  "releaseLabel": "Hobby November 25, 2026. Members Only December 3, 2026, per Checklist Insider.",
+  "summary": "Hobby configuration and the autograph and Co-Signers rates reproduced from Topps' sheet. Co-Signers rates cover any card in that row.",
+  "videoSlugs": [
+    "stadium-club-basketball-odds"
+  ],
+  "amazonQuery": "2025-26 Topps Stadium Club Basketball hobby box",
+  "oddsStatus": "posted",
+  "oddsNote": "Checklist Insider labels these pack odds, and the video says packs. Topps does not say on the reproduced sheet whether each rate is per pack or per box. Each rate covers the whole row, not one player.",
+  "oddsSourceName": "Checklist Insider reprint of the Topps odds sheet",
+  "oddsSourceUrl": "https://www.checklistinsider.com/2025-26-topps-stadium-club-basketball",
+  "checklistStatus": "partial",
+  "checklistNote": "The full base checklist is not in the site data. Co-Signers is a 25-pair set. The Flagg and Knueppel pair is one of those pairs.",
+  "overview": [
+    "Breaking Analytics calls this the first Stadium Club Basketball release in 19 years.",
+    "A hobby box is 16 packs of 8 cards, 128 cards, listed at $209.99, with one autograph per box. Night Vision is in every hobby pack.",
+    "ANY Co-Signers card is 1:4,037 hobby packs. The Cooper Flagg and Kon Knueppel card is one of 25 pairs, so it is rarer than that rate. Topps does not publish per-card odds."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "16",
+      "cardsPerPack": "8",
+      "hits": "1 autograph per box. Night Vision in every hobby pack.",
+      "msrp": "$209.99 list price in HobbyMonitor, Checklist Insider, and Breaking Analytics",
+      "msrpOfficial": false,
+      "note": "12 boxes per case, per Checklist Insider. The Topps snippet in the sources states the pack count and the autograph, not the price."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Autographs",
+      "name": "Base autographs",
+      "detail": "Hobby rate in the odds table. A checklist size is not in the site data."
+    },
+    {
+      "group": "Autographs",
+      "name": "Co-Signers",
+      "detail": "25 pairs. Checklist Insider lists Cooper Flagg and Kon Knueppel as CS-KK."
+    },
+    {
+      "group": "Parallels",
+      "name": "Night Vision",
+      "detail": "In every hobby pack. HobbyMonitor calls it 1:1 in hobby."
+    },
+    {
+      "group": "Parallels",
+      "name": "Orange autographs",
+      "detail": "Numbered to 25."
+    },
+    {
+      "group": "Parallels",
+      "name": "Black autographs",
+      "detail": "Numbered to 10."
+    },
+    {
+      "group": "Parallels",
+      "name": "Gold Rainbow autographs",
+      "detail": "1/1."
+    },
+    {
+      "group": "Parallels",
+      "name": "Co-Signers Black",
+      "detail": "Numbered to 10. The rate covers any Black Co-Signers card."
+    }
+  ],
+  "odds": [
+    {
+      "row": "Base autographs",
+      "box": "Hobby",
+      "odds": "1:27",
+      "covers": "Any base autograph, not one player."
+    },
+    {
+      "row": "Orange /25",
+      "box": "Hobby",
+      "odds": "1:1,453",
+      "covers": "Any Orange autograph numbered to 25, not one player."
+    },
+    {
+      "row": "Black /10",
+      "box": "Hobby",
+      "odds": "1:2,955",
+      "covers": "Any Black autograph numbered to 10, not one player."
+    },
+    {
+      "row": "Gold Rainbow 1/1",
+      "box": "Hobby",
+      "odds": "1:29,151",
+      "covers": "Any Gold Rainbow 1/1 autograph, not one player."
+    },
+    {
+      "row": "Co-Signers",
+      "box": "Hobby",
+      "odds": "1:4,037",
+      "covers": "ANY Co-Signers card. The set has 25 pairs. This is not the odds of the Cooper Flagg and Kon Knueppel card."
+    },
+    {
+      "row": "Co-Signers Black /10",
+      "box": "Hobby",
+      "odds": "1:22,932",
+      "covers": "ANY Black /10 Co-Signers card, not one pair."
+    }
+  ]
+}

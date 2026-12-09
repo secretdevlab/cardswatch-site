@@ -268,16 +268,16 @@ h3 { margin: 0; font-size: 1.08rem; }
 }
 
 .takeaways, .notes, .sources, .chase { padding-left: 1.15rem; }
-.video-page,
-.prose,
+.video-page p,
+.prose p,
 .sources li,
-td,
-th,
 .card-summary,
 .lede,
-.player-note {
+.player-note,
+.callout p {
   overflow-wrap: anywhere;
 }
+th, td { overflow-wrap: normal; word-break: normal; }
 .takeaways li, .notes li, .chase li { margin: 0.45rem 0; }
 .chase { list-style: none; padding: 0; display: grid; gap: 0.8rem; }
 .chase li {
@@ -291,7 +291,7 @@ th,
 .chase p { margin: 0; color: var(--muted); }
 
 .table-scroll { overflow-x: auto; margin: 0.8rem 0 1.2rem; border: 1px solid var(--line); border-radius: 12px; }
-table { width: 100%; border-collapse: collapse; min-width: 42rem; }
+table { width: 100%; border-collapse: collapse; min-width: 52rem; }
 caption {
   caption-side: bottom;
   text-align: left;
@@ -340,6 +340,11 @@ thead th.emphasis { color: var(--gold); }
 .footer-name { color: var(--text); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.2rem; }
 .site-footer p { margin: 0.2rem 0; }
 
+.amazon { margin-top: 1.2rem; }
+.amazon ul { list-style: none; padding: 0; margin: 0; }
+.amazon li { margin: 0.35rem 0; }
+.amazon span { color: var(--muted); }
+
 @media (min-width: 720px) {
   .hero, .page-head, .video-page { padding-left: 1.6rem; padding-right: 1.6rem; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -349,7 +354,7 @@ thead th.emphasis { color: var(--gold); }
 
 @media (min-width: 980px) {
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .band { grid-template-columns: 0.8fr 1.4fr; }
+  .band { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadSite, loadVideos, sitePath } from "./content.mjs";
+import { loadSets, loadSite, loadVideos, sitePath } from "./content.mjs";
 import { escapeHtml } from "./render.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -35,6 +35,7 @@ if (!process.env.SITE_URL && built.url !== committed.url.replace(/\/$/, "")) {
 if (built.basePath !== site.basePath) fail("build.json basePath does not match the loaded site");
 
 const videos = loadVideos(root, site);
+const sets = loadSets(root);
 const index = read("index.html");
 const cssHref = sitePath(site, "/css/site.css");
 if (!index.includes(cssHref)) fail(`home page stylesheet is not ${cssHref}`);
@@ -44,6 +45,11 @@ if (!index.includes("long-run averages")) fail("footer is missing the averages n
 if (!index.includes('id="latest"')) fail("home page is missing the latest section");
 if (!index.includes("Featured breakdowns")) fail("home page is missing featured breakdowns");
 if (!index.includes("Subscribe")) fail("home page is missing the subscribe call to action");
+if (!index.includes(site.analyticsId)) fail("home page is missing the analytics id");
+if (!index.includes("As an Amazon Associate we earn from qualifying purchases.")) {
+  fail("home page is missing the affiliate disclosure");
+}
+if (!index.includes("/calendar/")) fail("home page does not link to the calendar");
 
 const homeJson = index.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
 if (!homeJson) fail("home page is missing JSON-LD");
@@ -91,8 +97,9 @@ for (const video of videos) {
   if (videoObject && !String(videoObject.embedUrl).endsWith(video.videoId)) {
     fail(`${video.slug} VideoObject embedUrl does not match`);
   }
-  if (videoObject && videoObject.name !== video.title) fail(`${video.slug} VideoObject name drifted`);
-  if (article && article.headline !== video.title) fail(`${video.slug} Article headline drifted`);
+  const visibleName = video.headline || video.title;
+  if (videoObject && videoObject.name !== visibleName) fail(`${video.slug} VideoObject name drifted`);
+  if (article && article.headline !== visibleName) fail(`${video.slug} Article headline drifted`);
   if (video.image && videoObject && !String(videoObject.thumbnailUrl).includes(video.videoId)) {
     fail(`${video.slug} thumbnail URL does not use the video id`);
   }
@@ -134,6 +141,38 @@ if (read("about/index.html") && !read("about/index.html").includes("AI-generated
 }
 if (!read("contact/index.html").includes(site.channelUrl)) fail("contact page is missing the channel link");
 
+for (const path of ["/calendar/", "/sets/", "/checklists/", "/odds/"]) {
+  const relative = `${path.slice(1)}index.html`;
+  const html = read(relative);
+  if (!html.includes(site.analyticsId)) fail(`${path} is missing analytics`);
+  if (!html.includes(`rel="canonical" href="${built.url}${path}"`)) {
+    fail(`${path} canonical is missing`);
+  }
+}
+
+for (const set of sets) {
+  const odds = read(`odds/${set.slug}/index.html`);
+  if (set.oddsStatus === "posted") {
+    if (!odds.includes("Covers")) fail(`${set.slug} odds page is missing Covers`);
+    for (const row of set.odds) {
+      if (!odds.includes(escapeHtml(row.covers))) fail(`${set.slug} dropped covers: ${row.covers}`);
+    }
+  } else if (!odds.includes("Odds not yet posted")) {
+    fail(`${set.slug} should be marked odds not yet posted`);
+  }
+  if (!read(`sets/${set.slug}/index.html`).includes("Find on Amazon")) fail(`${set.slug} set page is missing an Amazon link`);
+  if (!read(`sets/${set.slug}/index.html`).includes("amazon.com/s?")) fail(`${set.slug} Amazon link is not a search URL`);
+  if (!read(`sets/${set.slug}/index.html`).includes(`tag=${site.amazonTag}`)) fail(`${set.slug} Amazon tag is missing`);
+}
+
+const banned = [/worth it/i, /best value/i, /is a buy/i, /is a trap/i];
+for (const relative of ["index.html", "calendar/index.html", "odds/index.html", "sets/index.html"]) {
+  const html = read(relative);
+  for (const pattern of banned) {
+    if (pattern.test(html)) fail(`${relative} contains ${pattern}`);
+  }
+}
+
 const htmlFiles = [];
 function collect(dir, prefix = "") {
   for (const name of readdirSync(dir)) {
@@ -149,6 +188,9 @@ for (const relative of htmlFiles) {
   const html = readFileSync(join(out, relative), "utf8");
   for (const id of committed.excludedVideoIds) {
     if (html.includes(id)) fail(`${relative} contains excluded video ${id}`);
+  }
+  for (const pattern of banned) {
+    if (pattern.test(html)) fail(`${relative} contains ${pattern}`);
   }
   const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
   for (const link of hrefs) {

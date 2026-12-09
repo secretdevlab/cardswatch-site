@@ -53,13 +53,33 @@ function pills(site, video) {
 
 function searchText(site, video) {
   const names = [
-    video.title,
+    displayTitle(video),
     video.topic,
     video.summary,
     ...video.categories.map((slug) => categoryBySlug(site, slug).name),
     video.format ? formatBySlug(site, video.format).name : "",
   ];
   return escapeHtml(names.join(" ").toLowerCase());
+}
+
+export function displayTitle(video) {
+  return video.headline || video.title;
+}
+
+export function amazonSearch(site, query) {
+  const params = new URLSearchParams({ k: query, tag: site.amazonTag });
+  return `https://www.amazon.com/s?${params.toString()}`;
+}
+
+export function amazonLinks(site, links) {
+  if (!links?.length) return "";
+  const items = links
+    .map(
+      (link) =>
+        `<li><a href="${escapeHtml(amazonSearch(site, link.query))}" rel="noopener noreferrer sponsored">Find on Amazon</a> <span>${escapeHtml(link.label)}</span></li>`,
+    )
+    .join("");
+  return `<aside class="amazon"><h2>Products</h2><ul>${items}</ul><p>Search links on Amazon. The label is the product name used in the search.</p></aside>`;
 }
 
 export function renderCard(site, video) {
@@ -74,7 +94,7 @@ export function renderCard(site, video) {
     <div class="thumb">${thumb}</div>
     <div class="card-body">
       <p class="meta">${pills(site, video)}<time datetime="${video.date}">${escapeHtml(formatDate(video.date))}</time></p>
-      <h3><a class="stretch" href="${href(site, `/videos/${video.slug}/`)}">${escapeHtml(video.title)}</a></h3>
+      <h3><a class="stretch" href="${href(site, `/videos/${video.slug}/`)}">${escapeHtml(displayTitle(video))}</a></h3>
       <p class="card-summary">${escapeHtml(video.summary)}</p>
       ${flag}
     </div>
@@ -91,6 +111,12 @@ function header(site, current) {
     const on = current === path ? ` aria-current="page"` : "";
     return `<a href="${href(site, path)}"${on}>${escapeHtml(label)}</a>`;
   };
+  const sections = [
+    link("/calendar/", "Calendar"),
+    link("/checklists/", "Checklists"),
+    link("/odds/", "Odds"),
+    link("/sets/", "Set breakdowns"),
+  ].join("");
   const categories = site.categories.map((item) => link(`/category/${item.slug}/`, item.name)).join("");
   const formats = site.formats.map((item) => link(`/format/${item.slug}/`, item.name)).join("");
   return `<a class="skip" href="#content">Skip to content</a>
@@ -100,6 +126,7 @@ function header(site, current) {
     <span class="word"><span class="word-cards">Cards</span> <span class="word-watch">Watch</span></span>
   </a>
   <nav class="nav" aria-label="Primary">
+    <span class="nav-group">${sections}</span>
     <span class="nav-group">${categories}</span>
     <span class="nav-group">${formats}</span>
     <span class="nav-group">${link("/about/", "About")}${link("/contact/", "Contact")}</span>
@@ -117,16 +144,17 @@ function footer(site) {
     <div>
       <p>Odds on the video pages are long-run averages, not guarantees for any pack, box, or card.</p>
       <p>Not financial advice. Past sales are not appraisals.</p>
+      <p>As an Amazon Associate we earn from qualifying purchases.</p>
     </div>
     <div>
-      <p><a href="${escapeHtml(site.channelUrl)}?sub_confirmation=1" rel="noopener noreferrer">Subscribe on YouTube</a></p>
+      <p><a href="${escapeHtml(site.channelUrl)}" rel="noopener noreferrer">Cards Watch on YouTube</a></p>
       <p><a href="${href(site, "/about/")}">About</a> · <a href="${href(site, "/contact/")}">Contact</a></p>
     </div>
   </div>
 </footer>`;
 }
 
-function shell({ site, title, description, path, image, alt, type = "website", extraHead = "", json, body, current, script = "" }) {
+export function shell({ site, title, description, path, image, alt, type = "website", extraHead = "", json, body, current, script = "" }) {
   const canonical = absoluteUrl(site, path);
   const imageAbsolute = image.startsWith("http") ? image : absoluteUrl(site, image);
   return `<!DOCTYPE html>
@@ -155,6 +183,8 @@ function shell({ site, title, description, path, image, alt, type = "website", e
   <meta name="twitter:image:alt" content="${escapeHtml(alt)}">
   <link rel="icon" href="${href(site, "/favicon.svg")}" type="image/svg+xml">
   <link rel="stylesheet" href="${href(site, "/css/site.css")}">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${escapeHtml(site.analyticsId)}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${escapeHtml(site.analyticsId)}');</script>
   ${extraHead}
   ${json ? jsonLd(json) : ""}
 </head>
@@ -206,6 +236,15 @@ export function renderHome(site, videos) {
     <p class="hero-note">Every figure on a video page is copied from that video's verified lock file. Set and tier odds cover any card in that insert or tier, not one specific card or player. Odds are long-run averages. Not financial advice.</p>
   </section>
   <section class="band" aria-label="Browse">
+    <div>
+      <h2>Reference</h2>
+      <ul class="link-row">
+        <li><a href="${href(site, "/calendar/")}">Release calendar</a></li>
+        <li><a href="${href(site, "/checklists/")}">Checklists</a></li>
+        <li><a href="${href(site, "/odds/")}">Odds</a></li>
+        <li><a href="${href(site, "/sets/")}">Set breakdowns</a></li>
+      </ul>
+    </div>
     <div>
       <h2>Category</h2>
       <ul class="link-row">
@@ -337,14 +376,15 @@ function relatedCards(site, video, videos) {
   </section>`;
 }
 
-export function renderVideo(site, video, videos) {
+export function renderVideo(site, video, videos, set = null) {
   const path = `/videos/${video.slug}/`;
   const pageUrl = absoluteUrl(site, path);
   const thumb = imageUrl(site, video);
+  const name = displayTitle(video);
   const videoObject = {
     "@type": "VideoObject",
     "@id": `${pageUrl}#video`,
-    name: video.title,
+    name,
     description: video.summary,
     thumbnailUrl: thumb,
     uploadDate: video.date,
@@ -356,7 +396,7 @@ export function renderVideo(site, video, videos) {
   const article = {
     "@type": "Article",
     "@id": `${pageUrl}#article`,
-    headline: video.title,
+    headline: name,
     description: video.summary,
     datePublished: video.date,
     image: thumb,
@@ -454,13 +494,13 @@ export function renderVideo(site, video, videos) {
   const body = `<article class="video-page">
     <p class="crumbs"><a href="${href(site, "/")}">Home</a> <span aria-hidden="true">/</span> ${crumbs}</p>
     <p class="meta">${pills(site, video)}<time datetime="${video.date}">${escapeHtml(formatDate(video.date))}</time></p>
-    <h1>${escapeHtml(video.title)}</h1>
+    <h1>${escapeHtml(name)}</h1>
     <p class="lede">${escapeHtml(video.summary)}</p>
     ${withheld}
     ${correction}
     ${figure}
     <div class="player">
-      <iframe src="${embedUrl(video)}" title="${escapeHtml(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <iframe src="${embedUrl(video)}" title="${escapeHtml(name)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
     <p class="player-note">Some uploads stay private until they are published. This embed uses the video id, so the player works once the video is public. <a href="${watchUrl(video)}" rel="noopener noreferrer">Open it on YouTube</a>.</p>
     ${onPage}
@@ -470,13 +510,18 @@ export function renderVideo(site, video, videos) {
     ${chases}
     ${sources}
     ${notes}
+    ${
+      set
+        ? `<nav class="onpage" aria-label="This set"><a href="${href(site, `/sets/${set.slug}/`)}">Set breakdown</a><a href="${href(site, `/checklists/${set.slug}/`)}">Checklist</a><a href="${href(site, `/odds/${set.slug}/`)}">Odds</a><a href="${href(site, "/calendar/")}">Release calendar</a></nav>${amazonLinks(site, [{ label: set.name, query: set.amazonQuery }, ...site.supplies])}`
+        : ""
+    }
   </article>
   ${relatedCards(site, video, videos)}
   ${subscribe(site)}`;
 
   return shell({
     site,
-    title: `${video.title} · Cards Watch`,
+    title: `${name} · Cards Watch`,
     description: video.summary,
     path,
     image: video.image || site.defaultImage,
@@ -499,7 +544,7 @@ export function renderAbout(site, videos) {
     <h2>How the numbers are used</h2>
     <p>Odds are printed the way the lock file's "covers" line describes them. A set or tier ratio covers any card in that insert or tier. It is not the odds of one specific card or one player. A specific card is rarer than the tier rate, and the lock files say Topps often does not publish per-card odds.</p>
     <p>Odds are long-run averages from the cited sheet or hobby-site reprint, not a promise about the next box. Where a page shows arithmetic, it is labeled as arithmetic from those locked inputs.</p>
-    <p>Not financial advice. A past auction result is not an appraisal, and a store-versus-resale note is not a recommendation to buy.</p>
+    <p>Not financial advice. A past auction result is not an appraisal, and a store-versus-resale note is not a purchase recommendation.</p>
     <h2>Voiceovers</h2>
     <p>Voiceovers on Cards Watch are AI-generated text-to-speech. Card and box photos in the videos are real product, preview, or auction photos, as credited on each page.</p>
     <h2>The channel</h2>
