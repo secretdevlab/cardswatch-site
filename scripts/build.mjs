@@ -110,5 +110,7 @@ cpSync(join(root, "assets", "images"), join(out, "images"), { recursive: true })
 cpSync(join(root, "src", "css", "site.css"), join(out, "css", "site.css"));
 cpSync(join(root, "src", "js", "home.js"), join(out, "js", "home.js"));
 cpSync(join(root, "src", "favicon.svg"), join(out, "favicon.svg"));
+cpSync(join(root, "src", "favicon-32.png"), join(out, "favicon-32.png"));
+cpSync(join(root, "src", "favicon-192.png"), join(out, "favicon-192.png"));
 
 console.log(`Built ${videos.length} videos and ${sets.length} sets (${urls.length} URLs) at ${site.url}`);

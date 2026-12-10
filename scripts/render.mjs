@@ -122,8 +122,7 @@ function header(site, current) {
   return `<a class="skip" href="#content">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="${href(site, "/")}">
-    <img class="mark" src="${href(site, "/favicon.svg")}" alt="" width="28" height="28">
-    <span class="word"><span class="word-cards">Cards</span> <span class="word-watch">Watch</span></span>
+    <img src="${href(site, "/images/cardswatch-logo.png")}" alt="Cards Watch" width="180" height="180">
   </a>
   <nav class="nav" aria-label="Primary">
     <span class="nav-group">${sections}</span>
@@ -165,7 +164,7 @@ export function shell({ site, title, description, path, image, alt, type = "webs
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
-  <meta name="theme-color" content="#070b16">
+  <meta name="theme-color" content="#000000">
   <meta property="og:site_name" content="${escapeHtml(site.name)}">
   <meta property="og:type" content="${escapeHtml(type)}">
   <meta property="og:title" content="${escapeHtml(title)}">
@@ -181,7 +180,11 @@ export function shell({ site, title, description, path, image, alt, type = "webs
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${escapeHtml(imageAbsolute)}">
   <meta name="twitter:image:alt" content="${escapeHtml(alt)}">
-  <link rel="icon" href="${href(site, "/favicon.svg")}" type="image/svg+xml">
+  <link rel="icon" href="${href(site, "/favicon-32.png")}" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="${href(site, "/favicon-192.png")}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="${href(site, "/css/site.css")}">
   <script async src="https://www.googletagmanager.com/gtag/js?id=${escapeHtml(site.analyticsId)}"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${escapeHtml(site.analyticsId)}');</script>
