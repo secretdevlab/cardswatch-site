@@ -1,0 +1,38 @@
+{
+  "slug": "example-set",
+  "name": "Year Brand Set Name",
+  "manufacturer": "Topps",
+  "sport": "Baseball",
+  "releaseDate": null,
+  "releaseLabel": "TBD",
+  "summary": "One or two sentences. State whether the odds sheet is posted.",
+  "videoSlugs": [],
+  "amazonQuery": "Year Brand Set Name hobby box",
+  "oddsStatus": "not-posted",
+  "oddsNote": "Odds not yet posted. Say which page was checked.",
+  "oddsSourceName": "",
+  "oddsSourceUrl": "",
+  "checklistStatus": "partial",
+  "checklistNote": "Say what is missing.",
+  "overview": [
+    "Only facts from a lock file or an official sheet."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "TBD",
+      "cardsPerPack": "TBD",
+      "hits": "TBD",
+      "msrp": null,
+      "msrpOfficial": false
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Base",
+      "name": "Base set",
+      "detail": "TBD if the size is not in the source."
+    }
+  ],
+  "odds": []
+}

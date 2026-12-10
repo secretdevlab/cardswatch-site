@@ -1,0 +1,75 @@
+{
+  "slug": "2026-topps-royalty-wwe",
+  "name": "2026 Topps Royalty WWE",
+  "manufacturer": "Topps",
+  "sport": "Non-sports",
+  "releaseDate": "2026-12-04",
+  "releaseLabel": "December 4, 2026, at 11:00 AM Eastern, on EQL, from the Topps product page.",
+  "summary": "Hobby configuration from the Topps release line and Checklist Insider. The official odds sheet was not loaded, so this odds page does not reprint ratios.",
+  "videoSlugs": [
+    "topps-royalty-wwe-odds"
+  ],
+  "amazonQuery": "2026 Topps Royalty WWE hobby box",
+  "oddsStatus": "not-posted",
+  "oddsNote": "The official Topps sheet was not on the odds directory and was not opened from the product page. Hobby-site reprints are not copied onto this page. The video page records the Checklist Insider and HobbyMonitor figures and says the official sheet wins if it differs.",
+  "checklistStatus": "partial",
+  "checklistNote": "Checklist sizes below are the ones both sources agreed on in the video lock. A full name-by-name checklist is not copied here.",
+  "overview": [
+    "The Topps product page says the hobby box is available December 4, 2026, at 11:00 AM Eastern on EQL. The fetched page text did not include a price or odds.",
+    "Checklist Insider lists $899.99, one pack of 10 cards, and 6 autographs and 2 relics per box on average. That price is not marked as an official MSRP because it was not on the fetched Topps page."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "1",
+      "cardsPerPack": "10",
+      "hits": "6 autographs and 2 relics per box, on average, per Checklist Insider and HobbyMonitor",
+      "msrp": "$899.99 listed by Checklist Insider",
+      "msrpOfficial": false,
+      "note": "4 boxes per case, per Checklist Insider."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Base",
+      "name": "Base set",
+      "detail": "100 cards. Gold is numbered to 10."
+    },
+    {
+      "group": "Autographs",
+      "name": "WrestleMania Patch Autographs",
+      "detail": "57 cards, each a 1/1 redemption."
+    },
+    {
+      "group": "Autographs",
+      "name": "Written Into History",
+      "detail": "20 cards, numbered to 25."
+    },
+    {
+      "group": "Autographs",
+      "name": "30th Anniversary Autographs",
+      "detail": "11 cards, numbered to 10, described as a continuation."
+    },
+    {
+      "group": "Autographs",
+      "name": "Welcome to the Club",
+      "detail": "21 Cena dual autograph cards, each a 1/1."
+    },
+    {
+      "group": "Relics",
+      "name": "Four Corner Relic Autographs",
+      "detail": "39 cards. Green is numbered to 5."
+    },
+    {
+      "group": "Inserts",
+      "name": "Liquid Silver",
+      "detail": "Checklist size was TBA."
+    },
+    {
+      "group": "Parallels",
+      "name": "Liquid Gold",
+      "detail": "1/1 parallel of Liquid."
+    }
+  ],
+  "odds": []
+}

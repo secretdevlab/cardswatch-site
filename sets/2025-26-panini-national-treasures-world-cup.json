@@ -1,0 +1,75 @@
+{
+  "slug": "2025-26-panini-national-treasures-world-cup",
+  "name": "2025-26 Panini National Treasures Road to the FIFA World Cup",
+  "manufacturer": "Panini",
+  "sport": "Soccer",
+  "releaseDate": "2026-11-25",
+  "releaseLabel": "November 25, 2026.",
+  "summary": "Hobby configuration and checklist print runs. Panini does not post pack or box pull odds for this product.",
+  "videoSlugs": [
+    "national-treasures-world-cup-chases"
+  ],
+  "amazonQuery": "2025-26 Panini National Treasures Road to the World Cup hobby box",
+  "oddsStatus": "not-posted",
+  "oddsNote": "Panini publishes no pack or box pull odds for this product. Print runs on the checklist page are numbering, not pull rates.",
+  "checklistStatus": "partial",
+  "checklistNote": "These are the checklist print runs and set sizes in the lock. They are not pull odds. A full base checklist is not in the site data.",
+  "overview": [
+    "The hobby box list price is $2,199.95. It is one 10-card pack, with 4 boxes per case. Panini says 8 autographs or memorabilia cards per box, on average.",
+    "The base set is 150 cards. Platinum parallels are numbered 1/1. That is the parallel's print run, not a pull rate for one player."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "1",
+      "cardsPerPack": "10",
+      "hits": "8 autographs or memorabilia cards per box, on average",
+      "msrp": "$2,199.95",
+      "msrpOfficial": true,
+      "note": "Panini product page. 4 boxes per case."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Base",
+      "name": "Base set",
+      "detail": "150 cards. Lionel Messi's base card is #39."
+    },
+    {
+      "group": "Parallels",
+      "name": "Platinum",
+      "detail": "Numbered 1/1. A print run for the parallel, not a pull rate."
+    },
+    {
+      "group": "Autographs",
+      "name": "Brand Logo Autographs",
+      "detail": "25 cards, all 1/1. James Rodriguez is #6."
+    },
+    {
+      "group": "Autographs",
+      "name": "Peerless Signatures, Erling Haaland",
+      "detail": "Checklist lists /20 for checklist #3."
+    },
+    {
+      "group": "Autographs",
+      "name": "Triple Autograph Booklet, Brazil",
+      "detail": "Alisson Becker, Gabriel, and Raphinha. Checklist lists /49."
+    },
+    {
+      "group": "Autographs",
+      "name": "Definitive Ink, Robert Lewandowski",
+      "detail": "Checklist lists /49 for checklist #7."
+    },
+    {
+      "group": "Autographs",
+      "name": "The Future, Pedri",
+      "detail": "Checklist lists /1. Marked no base."
+    },
+    {
+      "group": "Relics",
+      "name": "Colossal Materials, Cristiano Ronaldo",
+      "detail": "Memorabilia card. Checklist lists /99."
+    }
+  ],
+  "odds": []
+}

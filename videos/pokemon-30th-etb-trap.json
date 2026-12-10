@@ -2,6 +2,7 @@
   "slug": "pokemon-30th-etb-trap",
   "videoId": "4ldqW776ya8",
   "title": "30th Celebration ETB: $50 Is a Buy, $100 Is a Trap",
+  "headline": "Pokémon 30th Celebration Elite Trainer Box: reported prices",
   "date": "2026-12-02",
   "sortIndex": 14,
   "topic": "Pokémon 30th Celebration Elite Trainer Box store prices versus resale, from CardWire's December 2, 2026 update. No pack odds.",
@@ -12,15 +13,15 @@
   "featured": false,
   "figures": "locked",
   "image": "/images/4ldqW776ya8.jpg",
-  "imageAlt": "YouTube thumbnail of the Pokémon 30th Celebration Elite Trainer Box with the hook text $50 BUY $100 TRAP.",
+  "imageAlt": "YouTube thumbnail of a Pokémon 30th Celebration Elite Trainer Box.",
   "summary": "CardWire's December 2 prices for the Pokémon 30th Celebration Elite Trainer Box. The eBay median is about $108. No pack odds are posted.",
   "paragraphs": [
-    "CardWire's December 2, 2026 update is the price source. The article is by Jeff Newman, published December 1 and updated December 2. The title's buy-and-trap wording is the video's framing of those after-fee figures. It is not a promise that a box will resell.",
+    "CardWire's December 2, 2026 update is the price source. The article is by Jeff Newman, published December 1 and updated December 2. This page lists those reported prices and after-fee figures. It does not add a recommendation.",
     "Pokémon has not posted pack insertion odds for this product. The official Elite Trainer Box page lists contents, including 9 booster packs. That is what is in the box, not a pull rate."
   ],
   "takeaways": [
     "The Elite Trainer Box's eBay figure is about $108, the median of 230 sales from November 18 to December 2.",
-    "At Dollar General's $50 in-store price, CardWire's fee method leaves about $43. At GameStop's $100 in-store price, it loses about $7. Shipping is not counted.",
+    "CardWire's after-fee figure is about $43 at Dollar General's $50 in-store price and about $7 below the store price at GameStop's $100 in-store price. Shipping is not counted.",
     "The about $53 after-fee figure is the Night Ultra-Premium Collection only. The Day box is about $28. The official photo shows both boxes."
   ],
   "tables": [
@@ -47,13 +48,13 @@
         ],
         [
           "GameStop",
-          "$100 in stores, loses about $7 after eBay fees",
+          "$100 in stores. CardWire's after-fee figure is about $7 below that price.",
           "That same ETB at GameStop's in-store price, after the same fee method."
         ],
         [
           "Amazon",
           "$60 by invite, one per invite",
-          "The ETB access condition CardWire lists. Not an after-fee profit."
+          "The ETB access condition CardWire lists. CardWire does not print an after-fee figure for this row."
         ],
         [
           "Walmart",
@@ -80,7 +81,7 @@
     {
       "kind": "prices",
       "heading": "Ultra-Premium Collections",
-      "intro": "The official product photo shows the Day box and the Night box together. The after-fee figures are not interchangeable. CardWire calls the Night box the largest after-fee figure in its table.",
+      "intro": "The official product photo shows the Day box and the Night box together. The after-fee figures are separate. CardWire's table lists about $53 for the Night box and about $28 for the Day box.",
       "caption": "30th Celebration Ultra-Premium Collections from the same CardWire table. Night and Day are separate rows.",
       "columns": [
         "Box",
@@ -143,7 +144,7 @@
   ],
   "notes": [
     "CardWire's other 30th Celebration rows, including the Binder Collection, Booster Bundle, Mini Tin Display, and ex Box, are not in the video's spoken script and are not repeated here.",
-    "Resale medians are not a guarantee. This is not a recommendation to buy.",
+    "Resale medians are not a guarantee. This page does not add a recommendation.",
     "Voiceover for the video is AI-generated text-to-speech."
   ],
   "correction": null,

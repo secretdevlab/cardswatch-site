@@ -1,0 +1,1106 @@
+{
+  "slug": "2026-topps-chrome-football",
+  "name": "2026 Topps Chrome Football",
+  "manufacturer": "Topps",
+  "sport": "Football",
+  "releaseDate": "2026-11-18",
+  "releaseLabel": "November 18, 2026 for hobby and retail. Mega release day is December 16, 2026 on the Topps product page.",
+  "summary": "Box formats, official per-pack odds, and the checklist counts named in the Cards Watch lock. Each odds ratio covers any card in that row.",
+  "videoSlugs": [
+    "2026-topps-chrome-football-breakdown",
+    "topps-chrome-football-v2"
+  ],
+  "amazonQuery": "2026 Topps Chrome Football hobby box",
+  "oddsStatus": "posted",
+  "oddsNote": "Official Topps sheet, read as per pack. Each ratio covers any card in that insert or tier, not one player.",
+  "oddsSourceName": "Official 2026 Topps Chrome Football odds PDF",
+  "oddsSourceUrl": "https://cdn.sanity.io/files/hj34sz77/production/d5a571a07afc1559a4631db5fcf20e9334e9d0b6.pdf",
+  "checklistStatus": "partial",
+  "checklistNote": "A full player-by-player checklist is not in the site data. These are the set sizes and parallel names from the video lock.",
+  "overview": [
+    "Hobby and retail released November 18, 2026. The base set is 400 cards: 300 veterans and 100 rookies, per Checklist Insider.",
+    "The official sheet does not print a unit. The lock reads every ratio as per pack. A hanger is one pack, so a hanger ratio is also per box. Breaker's Delight is one pack per box.",
+    "Retail boxes do not guarantee an autograph. The Mega product page listed December 16, 2026, and showed the box sold out when that page was checked."
+  ],
+  "boxes": [
+    {
+      "name": "Hobby",
+      "packs": "20",
+      "cardsPerPack": "4",
+      "hits": "1 autograph per box",
+      "msrp": "$449.99 release price ($439.99 presale)",
+      "msrpOfficial": true,
+      "note": "Topps launch price quoted by the CardBoard Report. 12 boxes per case."
+    },
+    {
+      "name": "Jumbo",
+      "packs": "12",
+      "cardsPerPack": "11",
+      "hits": "2 autographs per box",
+      "msrp": "$799.99",
+      "msrpOfficial": true,
+      "note": "Checklist Insider lists an earlier price of $789.99 before a $10 release-day increase."
+    },
+    {
+      "name": "Jumbo FDI",
+      "packs": "12",
+      "cardsPerPack": "11",
+      "hits": "1 Molten Mercury autograph, 2 additional autographs, 2 Molten Mercury parallels, and 2 additional parallels, per Checklist Insider",
+      "msrp": "Dutch auction opened at $3,500 and sold out at $2,500",
+      "msrpOfficial": false
+    },
+    {
+      "name": "Breaker's Delight",
+      "packs": "1",
+      "cardsPerPack": "12",
+      "hits": "1 Geometric autograph and 1 additional autograph, per Checklist Insider",
+      "msrp": null,
+      "msrpOfficial": false
+    },
+    {
+      "name": "Hanger",
+      "packs": "1",
+      "cardsPerPack": "14",
+      "hits": "No guaranteed autograph",
+      "msrp": "$19.99",
+      "msrpOfficial": true
+    },
+    {
+      "name": "Value",
+      "packs": "7",
+      "cardsPerPack": "4",
+      "hits": "No guaranteed autograph",
+      "msrp": "$44.99",
+      "msrpOfficial": true
+    },
+    {
+      "name": "Mega",
+      "packs": "6",
+      "cardsPerPack": "7",
+      "hits": "No guaranteed autograph",
+      "msrp": "$79.99 on the Topps page when checked",
+      "msrpOfficial": true,
+      "note": "The CardBoard Report saw no price displayed on November 21."
+    },
+    {
+      "name": "Fanatics Box",
+      "packs": "TBD",
+      "cardsPerPack": "TBD",
+      "hits": "TBD",
+      "msrp": null,
+      "msrpOfficial": false,
+      "note": "The sheet has a Fanatics Box column. A list price is not in the site data."
+    }
+  ],
+  "checklist": [
+    {
+      "group": "Base",
+      "name": "Base set",
+      "detail": "400 cards: 300 veterans and 100 rookies."
+    },
+    {
+      "group": "Inserts",
+      "name": "Kaiju",
+      "detail": "10 cards."
+    },
+    {
+      "group": "Inserts",
+      "name": "Super Bowl at Night",
+      "detail": "15 cards."
+    },
+    {
+      "group": "Inserts",
+      "name": "Tecmo",
+      "detail": "17 cards."
+    },
+    {
+      "group": "Inserts",
+      "name": "Ultra Violet",
+      "detail": "20 cards."
+    },
+    {
+      "group": "Inserts",
+      "name": "Chrome Radiating Rookies",
+      "detail": "20 cards. No retail odds on the sheet."
+    },
+    {
+      "group": "Inserts",
+      "name": "Glass Canvas",
+      "detail": "25 cards. Retail exclusive."
+    },
+    {
+      "group": "Inserts",
+      "name": "Shadow Etch",
+      "detail": "15 cards."
+    },
+    {
+      "group": "Inserts",
+      "name": "Helix",
+      "detail": "15 cards."
+    },
+    {
+      "group": "Autographs",
+      "name": "Rookie Variation Autographs",
+      "detail": "92 cards in the base, uncolored row."
+    },
+    {
+      "group": "Autographs",
+      "name": "Tecmo Autographs",
+      "detail": "14 cards. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "group": "Autographs",
+      "name": "Gold Shield Autographs",
+      "detail": "5 cards, each a 1/1."
+    },
+    {
+      "group": "Autographs",
+      "name": "Retail Rookie Autographs",
+      "detail": "Retail-only autograph set. A checklist size is not in the site data."
+    },
+    {
+      "group": "Parallels",
+      "name": "Base Superfractor",
+      "detail": "1/1 base parallel."
+    },
+    {
+      "group": "Parallels",
+      "name": "Blue Wave Refractor",
+      "detail": "Jumbo and Jumbo FDI."
+    },
+    {
+      "group": "Parallels",
+      "name": "Pulsar Refractor",
+      "detail": "Hanger only."
+    },
+    {
+      "group": "Parallels",
+      "name": "Red, White, and Blue Refractor",
+      "detail": "Value box only."
+    },
+    {
+      "group": "Parallels",
+      "name": "X-Fractor",
+      "detail": "Mega only."
+    },
+    {
+      "group": "Parallels",
+      "name": "Topps Logofractor",
+      "detail": "Fanatics Box only."
+    }
+  ],
+  "odds": [
+    {
+      "row": "Kaiju",
+      "box": "Hobby",
+      "odds": "1:4,159 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Jumbo",
+      "odds": "1:1,407 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Breaker's Delight",
+      "odds": "1:88 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Jumbo FDI",
+      "odds": "1:1,434 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Hanger",
+      "odds": "1:9,184 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Value",
+      "odds": "1:31,938 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Mega",
+      "odds": "1:14,619 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Kaiju",
+      "box": "Fanatics Box",
+      "odds": "1:11,087 per pack",
+      "covers": "Any of the 10 Kaiju cards, the base Kaiju row. Not one player. The Superfractor is a separate row."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Hobby",
+      "odds": "1:1,161 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Jumbo",
+      "odds": "1:498 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Breaker's Delight",
+      "odds": "1:30 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Jumbo FDI",
+      "odds": "1:504 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Hanger",
+      "odds": "1:3,462 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Value",
+      "odds": "1:20,804 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Mega",
+      "odds": "1:8,855 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Super Bowl at Night",
+      "box": "Fanatics Box",
+      "odds": "1:27,980 per pack",
+      "covers": "Any of the 15 Super Bowl at Night cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Hobby",
+      "odds": "1:2,822 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Jumbo",
+      "odds": "1:1,019 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Breaker's Delight",
+      "odds": "1:80 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Jumbo FDI",
+      "odds": "1:1,180 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Hanger",
+      "odds": "1:2,376 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Value",
+      "odds": "1:13,457 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Mega",
+      "odds": "1:6,070 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo",
+      "box": "Fanatics Box",
+      "odds": "1:58,668 per pack",
+      "covers": "Any of the 17 Tecmo cards."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Hobby",
+      "odds": "1:56,143 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Jumbo",
+      "odds": "1:21,338 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Breaker's Delight",
+      "odds": "1:1,523 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Jumbo FDI",
+      "odds": "1:21,338 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Hanger",
+      "odds": "1:385,650 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Value",
+      "odds": "1:1,124,811 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Mega",
+      "odds": "1:482,062 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Tecmo Autographs",
+      "box": "Fanatics Box",
+      "odds": "1:482,062 per pack",
+      "covers": "Any of the 14 Tecmo Autographs. Checklist Insider lists the set as numbered to 10."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Hobby",
+      "odds": "1:2,077 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Jumbo",
+      "odds": "1:703 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Breaker's Delight",
+      "odds": "1:44 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Jumbo FDI",
+      "odds": "1:627 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Hanger",
+      "odds": "1:4,587 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Value",
+      "odds": "1:15,952 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Mega",
+      "odds": "1:7,302 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Ultra Violet",
+      "box": "Fanatics Box",
+      "odds": "1:5,538 per pack",
+      "covers": "Any of the 20 Ultra Violet cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Hobby",
+      "odds": "1:1,125 per pack",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Jumbo",
+      "odds": "1:450 per pack",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Jumbo FDI",
+      "odds": "1:450 per pack",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Chrome Radiating Rookies",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 20 Chrome Radiating Rookies cards."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Hobby",
+      "odds": "1:647,864 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Jumbo",
+      "odds": "1:222,163 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Breaker's Delight",
+      "odds": "1:11,011 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Jumbo FDI",
+      "odds": "1:33,869 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Hanger",
+      "odds": "1:1,363,454 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Value",
+      "odds": "1:13,900,712 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Mega",
+      "odds": "1:5,573,568 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Gold Shield Autograph",
+      "box": "Fanatics Box",
+      "odds": "1:336,672 per pack",
+      "covers": "Any of the 5 Gold Shield Autograph cards. Each card is a 1/1. Not one player."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Jumbo FDI",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Hanger",
+      "odds": "1:2,077 per pack",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Value",
+      "odds": "1:12,482 per pack",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Mega",
+      "odds": "1:5,313 per pack",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Glass Canvas",
+      "box": "Fanatics Box",
+      "odds": "1:16,788 per pack",
+      "covers": "Any of the 25 Glass Canvas cards. Retail exclusive."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Hobby",
+      "odds": "1:247 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Jumbo",
+      "odds": "1:73 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Breaker's Delight",
+      "odds": "1:13 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Jumbo FDI",
+      "odds": "1:73 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Hanger",
+      "odds": "1:2,174 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Value",
+      "odds": "1:6,342 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Mega",
+      "odds": "1:2,718 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs",
+      "box": "Fanatics Box",
+      "odds": "1:2,718 per pack",
+      "covers": "Any of the 92 cards in the base, uncolored row. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Jumbo FDI",
+      "odds": "1:30 per pack",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Rookie Variation Autographs Molten Mercury",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any rookie in the Jumbo FDI-only Molten Mercury tier. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Jumbo FDI",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Hanger",
+      "odds": "1:183 per pack",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Value",
+      "odds": "1:533 per pack",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Mega",
+      "odds": "1:228 per pack",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Retail Rookie Autographs",
+      "box": "Fanatics Box",
+      "odds": "1:228 per pack",
+      "covers": "Any Retail Rookie Autographs card. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Hobby",
+      "odds": "1:22,096 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Jumbo",
+      "odds": "1:28,623 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Breaker's Delight",
+      "odds": "1:2,384 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Jumbo FDI",
+      "odds": "1:28,606 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Hanger",
+      "odds": "1:57,246 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Value",
+      "odds": "1:237,177 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Mega",
+      "odds": "1:57,246 per pack",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Base Superfractor",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any base-card Superfractor, a 1/1 base parallel. Not one player."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Jumbo",
+      "odds": "1:19 per pack",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Jumbo FDI",
+      "odds": "1:19 per pack",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Blue Wave Refractor",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Blue Wave Refractor. Jumbo and Jumbo FDI only."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Jumbo FDI",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Hanger",
+      "odds": "1:3 per pack",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Pulsar Refractor",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Pulsar Refractor, a hanger-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Jumbo FDI",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Value",
+      "odds": "1:7 per pack",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "Red, White, and Blue Refractor",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Red, White, and Blue Refractor, a value-box-only base parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Jumbo FDI",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Mega",
+      "odds": "1:1 per pack",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "X-Fractor",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any X-Fractor, a mega-only base parallel. 1:1 means one in every mega pack, for any card in that parallel."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Hobby",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Jumbo",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Jumbo FDI",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Topps Logofractor",
+      "box": "Fanatics Box",
+      "odds": "1:1 per pack",
+      "covers": "Any Topps Logofractor. Fanatics Box only."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Hobby",
+      "odds": "1:333 per pack",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Jumbo",
+      "odds": "1:133 per pack",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Breaker's Delight",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Jumbo FDI",
+      "odds": "1:133 per pack",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Hanger",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Value",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Mega",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Shadow Etch",
+      "box": "Fanatics Box",
+      "odds": "No odds in this column on the sheet",
+      "covers": "Any of the 15 Shadow Etch cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Hobby",
+      "odds": "1:6,912 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Jumbo",
+      "odds": "1:2,347 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Breaker's Delight",
+      "odds": "1:147 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Jumbo FDI",
+      "odds": "1:2,093 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Hanger",
+      "odds": "1:15,318 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Value",
+      "odds": "1:53,682 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Mega",
+      "odds": "1:24,381 per pack",
+      "covers": "Any of the 15 Helix cards."
+    },
+    {
+      "row": "Helix",
+      "box": "Fanatics Box",
+      "odds": "1:18,491 per pack",
+      "covers": "Any of the 15 Helix cards."
+    }
+  ]
+}

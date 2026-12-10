@@ -1,6 +1,6 @@
 # Cards Watch
 
-Static companion site for the [Cards Watch](https://www.youtube.com/channel/UCfvu8QeU1HArCVa-qW_Tn9w) YouTube channel. The channel covers trading-card news, pack and box odds, chase cards, market stories, and card history. Sports comes first. Pokémon and non-sports sets are included too.
+Static companion site for the [Cards Watch](https://www.youtube.com/@cardswatch) YouTube channel. The channel covers trading-card news, pack and box odds, chase cards, market stories, and card history. Sports comes first. Pokémon and non-sports sets are included too.
 
 The site is a dependency-free Node build, the same approach as [veganrecipe-app](https://github.com/secretdevlab/veganrecipe-app): one content file per video, HTML written to `_site/`, and a GitHub Actions workflow that deploys that folder to GitHub Pages. There is no CNAME yet. The public URL is configured in `site.json` and is currently `https://secretdevlab.github.io/cardswatch-site`.
 
@@ -122,13 +122,39 @@ Do this once, in order. No custom domain step belongs here.
 
 ### When a domain is chosen later
 
-1. Set `url` in `site.json` to `https://` plus the domain, with no path and no trailing slash, and push to `main`.
-2. In **Settings → Pages**, under **Custom domain**, enter the domain and save.
-3. Add the DNS records GitHub shows for that domain. Add a `CNAME` file in the repository only as part of that change, not before.
-4. After the Pages DNS check succeeds, enable **Enforce HTTPS**.
+The domain name is not in the repo. `site.json` `url` is the only base URL. Do not add a `CNAME` file until the name is final.
+
+1. Set `url` in `site.json` to `https://` plus the domain, with no path and no trailing slash. Push to `main` so canonical URLs, the sitemap, and `robots.txt` use the new origin.
+2. Add a `CNAME` file in the repository root containing only the bare domain, one line, no `https://`.
+3. In **Settings → Pages**, under **Custom domain**, enter that same domain and save.
+4. At GoDaddy, remove any parking A or AAAA records for the apex, then add:
+
+| Type | Name | Value |
+| --- | --- | --- |
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `secretdevlab.github.io` |
+
+5. After the Pages DNS check succeeds, enable **Enforce HTTPS**.
 
 Until those steps, keep `url` at `https://secretdevlab.github.io/cardswatch-site`.
 
+## Add a set
+
+Release calendar, checklist, odds, and set-breakdown pages are generated from one file per release. Copy `sets/_template.json` to `sets/<slug>.json`. The file name must match `slug`.
+
+Use only figures already sourced for that product. If a date, pack count, or price is not in the source, set it to `null` or the string `TBD`. Set `oddsStatus` to `not-posted` when the Topps or Panini sheet is not available, and leave `odds` as an empty array. The odds page then says "Odds not yet posted."
+
+When `oddsStatus` is `posted`, every odds object needs `row`, `box`, `odds`, and `covers`. The covers line must say the rate applies to any card in that insert or tier. `msrpOfficial` should be true only when a manufacturer page or official launch listing states the price. Other prices still display, with a note that they are not an official MSRP, and the calendar's MSRP column shows TBD.
+
+`amazonQuery` is the Amazon search phrase. The build adds `tag` from `site.json` (`amazonTag`). Do not paste a tracking link from somewhere else.
+
+Run `node scripts/build.mjs` and `node scripts/check.mjs`.
+
+Copy on the site stays factual. Do not add a buy, trap, or "worth it" line.
+
 ## Layout
 
-Video files live in `videos/`. Thumbnails live in `assets/images/`. `scripts/build.mjs` writes the HTML, sitemap, and robots.txt. `scripts/content.mjs` loads `site.json` and the video files. `scripts/render.mjs` writes the pages. `site.json` holds the channel URL, the public site URL, and the category and format lists.
+Video files live in `videos/`. Set files live in `sets/`. Thumbnails live in `assets/images/`. `scripts/build.mjs` writes the HTML, sitemap, and robots.txt from `site.json` `url`. `scripts/content.mjs` loads the video and set files. `scripts/render.mjs` and `scripts/sections.mjs` write the pages. `site.json` holds the channel URL, the analytics id, the Amazon tag, and the public site URL.
